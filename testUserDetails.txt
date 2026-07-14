@@ -1,0 +1,15 @@
+PS C:\Users\sreekutten.ps> Get-ADUser pocuser01 -Properties * |
+>> Select Name, SamAccountName, UserPrincipalName, EmployeeID, Department, Title, Office, Enabled
+
+
+Name              : POC User
+SamAccountName    : pocuser01
+UserPrincipalName : pocuser01@boomidev.local
+EmployeeID        :
+Department        : IT
+Title             : Software Engineer
+Office            : Chennai
+Enabled           :
+
+
+
